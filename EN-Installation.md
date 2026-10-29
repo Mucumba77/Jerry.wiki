@@ -4,17 +4,17 @@
 
 ## Choose a distribution
 
-The [releases](https://github.com/Mucumba77/Jerry/releases) provide a WAR and SHA-256 file for each target. For version 2.1.0:
+The [releases](https://github.com/Mucumba77/Jerry/releases) provide a WAR and SHA-256 file for each target. For version 2.1.1:
 
 | File | Tomcat | Minimum Java | Servlet API |
 | --- | --- | --- | --- |
-| `jerry-2.1.0-tomcat85.war` | 8.5 | 8 | `javax` |
-| `jerry-2.1.0-tomcat9.war` | 9.0 | 8 | `javax` |
-| `jerry-2.1.0-tomcat100.war` | 10.0 | 8 | `jakarta` |
-| `jerry-2.1.0-tomcat101.war` | 10.1 | 11 | `jakarta` |
-| `jerry-2.1.0-tomcat11.war` | 11.0 | 17 | `jakarta` |
+| `jerry-2.1.1-tomcat85.war` | 8.5 | 8 | `javax` |
+| `jerry-2.1.1-tomcat9.war` | 9.0 | 8 | `javax` |
+| `jerry-2.1.1-tomcat100.war` | 10.0 | 8 | `jakarta` |
+| `jerry-2.1.1-tomcat101.war` | 10.1 | 11 | `jakarta` |
+| `jerry-2.1.1-tomcat11.war` | 11.0 | 17 | `jakarta` |
 
-Tomcat 8.5 and 10.0 are no longer supported. For new installations, choose a supported Tomcat version where possible; see the [Tomcat version overview](https://tomcat.apache.org/whichversion). Jerry 2.1.0 was functionally tested with Tomcat 8.5.100, 9.0.123, 10.0.27, 10.1.61 and 11.0.27 in test environments. This does not guarantee compatibility with every patch level or third-party provider.
+Tomcat 8.5 and 10.0 are no longer supported. For new installations, choose a supported Tomcat version where possible; see the [Tomcat version overview](https://tomcat.apache.org/whichversion). Jerry 2.1.1 was functionally tested with Tomcat 8.5.100, 9.0.123, 10.0.27, 10.1.61 and 11.0.27 in test environments. This does not guarantee compatibility with every patch level or third-party provider.
 
 ## Deploy the WAR
 
