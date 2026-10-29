@@ -1,5 +1,7 @@
 # Betrieb, Sicherung und Fehlerbehebung
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting)
+
 ## Betrieb und Sicherung
 
 - Vor einem Upgrade offene SQL-Arbeit abschließen. Nicht bestätigte Transaktionen und aktive Diagnosefenster werden nicht auf einen anderen Prozess übertragen.
