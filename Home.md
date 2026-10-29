@@ -2,7 +2,7 @@
 
 **Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Home)
 
-Jerry ist eine selbst gehostete Verwaltungs- und Monitoring-Anwendung für Apache Tomcat. Sie wird als WAR in dem Tomcat installiert, den sie überwacht. Dieses Wiki beschreibt **Jerry 2.1.1** und richtet sich an Administratoren, Operatoren und Entwickler.
+Jerry ist eine selbst gehostete Verwaltungs- und Monitoring-Anwendung für Apache Tomcat. Sie wird als WAR in dem Tomcat installiert, den sie überwacht. Dieses Wiki beschreibt **Jerry 2.1.2** und richtet sich an Administratoren, Operatoren und Entwickler.
 
 ![Jerry-Dashboard in einer Testumgebung](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.png)
 
