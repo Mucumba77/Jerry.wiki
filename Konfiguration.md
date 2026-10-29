@@ -1,5 +1,7 @@
 # Jerry konfigurieren
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Configuration)
+
 Jerry liest beim Start optional eine UTF-8-Datei unter `$CATALINA_BASE/conf/jerry.properties`. Die kommentierte [Vorlage im Repository](https://github.com/Mucumba77/Jerry/blob/main/docs/jerry.properties.example) enthält die verfügbaren Beispiele. Fehlt die Datei, gelten die eingebauten Standardwerte.
 
 ## Speicherort und Übersteuerung
