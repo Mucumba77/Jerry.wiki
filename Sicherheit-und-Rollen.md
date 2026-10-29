@@ -1,5 +1,7 @@
 # Sicherheit, Anmeldung und Rollen
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Security-and-Roles)
+
 Jerry verwendet den von Tomcat konfigurierten Realm und FORM-Authentifizierung. Ein vorhandener LDAP-, Datenbank- oder anderer Realm kann verwendet werden, sofern er die Jerry-Rollen liefert. Jerry legt keine eigenen Benutzer an.
 
 ## Rollen
