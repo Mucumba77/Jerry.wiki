@@ -1,5 +1,7 @@
 # Installation und Upgrade
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Installation)
+
 ## Passende Distribution auswählen
 
 Die [Releases](https://github.com/Mucumba77/Jerry/releases) enthalten pro Plattform eine WAR und eine SHA-256-Datei. Für Version 2.1.0:
