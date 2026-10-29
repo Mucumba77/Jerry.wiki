@@ -1,5 +1,7 @@
 # Datenquellen und SQL-Arbeitsplatz
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Data-Sources-and-SQL)
+
 ## Datenquellen und Connection Pools
 
 Die Datenquellenansicht listet erkannte lokale/globale Tomcat-JNDI-Ressourcen sowie explizit konfigurierte direkte JDBC-Verbindungen. Je nach Anbieter zeigt Jerry **belegte, freie und maximale Connections**, Auslastung und eine Poolhistorie. Nicht unterstützte Werte sind als nicht verfügbar markiert; ResourceLinks können denselben Pool mehrfach referenzieren. Die Hintergrundsammlung überwacht bereits beobachtete Pools und leiht dafür keine Verbindung aus.
