@@ -7,18 +7,18 @@ Jerry ist eine selbst gehostete Verwaltungs- und Monitoring-Anwendung für Apach
 ## Einstieg
 
 1. [[Installation]] – passende WAR auswählen, bereitstellen und anmelden.
-2. [[Sicherheit-und-Rollen]] – Benutzer, Rechte und sicheren Zugriff einrichten.
+2. [Sicherheit und Rollen](https://github.com/Mucumba77/Jerry/wiki/Sicherheit-und-Rollen) – Benutzer, Rechte und sicheren Zugriff einrichten.
 3. [[Konfiguration]] – Datenverzeichnis, Log-Pfade und Grenzen festlegen.
-4. [[Oberflaeche-und-Monitoring]] – Dashboard, Diagramme, Metriken und Warnungen verstehen.
+4. [Oberfläche und Monitoring](https://github.com/Mucumba77/Jerry/wiki/Oberflaeche-und-Monitoring) – Dashboard, Diagramme, Metriken und Warnungen verstehen.
 
 ## Funktionen
 
-- [[Anwendungen-und-Frameworks]]: Anwendungen, Sessions, JSPs, JMX, Spring, Quartz, JMS-Clients und Hibernate.
-- [[HTTP-JMS-und-SQL-Instrumentierung]]: optionale Messung ausgehender Clients und JDBC-Aufrufe im Anwendungscode.
-- [[Datenquellen-und-SQL]]: Connection Pools, SQL-Editor, Transaktionen, Vervollständigung und CSV.
-- [[Logs-und-Diagnose]]: Log-Explorer, Threads, Cluster, Zertifikate und Systemdiagnose.
-- [[Betrieb-und-Fehlerbehebung]]: Sicherung, Upgrade, Grenzen und typische Fehler.
-- [[Entwicklung-und-Tests]]: Module, Build, Testumgebung und Beiträge.
+- [Anwendungen und Frameworks](https://github.com/Mucumba77/Jerry/wiki/Anwendungen-und-Frameworks): Anwendungen, Sessions, JSPs, JMX, Spring, Quartz, JMS-Clients und Hibernate.
+- [HTTP-, JMS- und SQL-Instrumentierung](https://github.com/Mucumba77/Jerry/wiki/HTTP-JMS-und-SQL-Instrumentierung): optionale Messung ausgehender Clients und JDBC-Aufrufe im Anwendungscode.
+- [Datenquellen und SQL](https://github.com/Mucumba77/Jerry/wiki/Datenquellen-und-SQL): Connection Pools, SQL-Editor, Transaktionen, Vervollständigung und CSV.
+- [Logs und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Logs-und-Diagnose): Log-Explorer, Threads, Cluster, Zertifikate und Systemdiagnose.
+- [Betrieb und Fehlerbehebung](https://github.com/Mucumba77/Jerry/wiki/Betrieb-und-Fehlerbehebung): Sicherung, Upgrade, Grenzen und typische Fehler.
+- [Entwicklung und Tests](https://github.com/Mucumba77/Jerry/wiki/Entwicklung-und-Tests): Module, Build, Testumgebung und Beiträge.
 
 ## Wichtige Grundlagen
 
