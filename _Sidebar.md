@@ -1,3 +1,8 @@
+### Sprache / Language
+
+- [Deutsch](https://github.com/Mucumba77/Jerry/wiki)
+- [English](https://github.com/Mucumba77/Jerry/wiki/EN-Home)
+
 ### Jerry-Wiki
 
 - [Startseite](https://github.com/Mucumba77/Jerry/wiki)
@@ -18,3 +23,17 @@
 - [Betrieb und Fehlerbehebung](https://github.com/Mucumba77/Jerry/wiki/Betrieb-und-Fehlerbehebung)
 - [Entwicklung und Tests](https://github.com/Mucumba77/Jerry/wiki/Entwicklung-und-Tests)
 - [Downloads](https://github.com/Mucumba77/Jerry/releases)
+
+### English documentation
+
+- [English home](https://github.com/Mucumba77/Jerry/wiki/EN-Home)
+- [Installation](https://github.com/Mucumba77/Jerry/wiki/EN-Installation)
+- [Security and roles](https://github.com/Mucumba77/Jerry/wiki/EN-Security-and-Roles)
+- [Configuration](https://github.com/Mucumba77/Jerry/wiki/EN-Configuration)
+- [Interface and monitoring](https://github.com/Mucumba77/Jerry/wiki/EN-Interface-and-Monitoring)
+- [Applications and frameworks](https://github.com/Mucumba77/Jerry/wiki/EN-Applications-and-Frameworks)
+- [HTTP, JMS and SQL instrumentation](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation)
+- [Data sources and SQL](https://github.com/Mucumba77/Jerry/wiki/EN-Data-Sources-and-SQL)
+- [Logs and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Logs-and-Diagnostics)
+- [Operations and troubleshooting](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting)
+- [Development and testing](https://github.com/Mucumba77/Jerry/wiki/EN-Development-and-Testing)
