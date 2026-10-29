@@ -1,5 +1,7 @@
 # Oberfläche und Monitoring
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Interface-and-Monitoring)
+
 ## Navigation und Einstellungen
 
 Die Seitenleiste führt zu Dashboard, Anwendungen, Speicher & GC, Requestprozessoren, Connectoren, Threads, Cluster, SQL, Datenquellen, Log-Explorer, Zertifikaten und System & Diagnose. Tabellen bieten je nach Ansicht Filter, Sortierung und Spaltenoptionen. Über die Kopfzeile lassen sich Sprache und helles/dunkles Design wählen. Die Sprachwahl wird lokal im Browser gespeichert; Übersetzungen sind maschinell unterstützt, und einzelne dynamische Meldungen können in ihrer Originalsprache bleiben.
