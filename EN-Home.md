@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](https://github.com/Mucumba77/Jerry/wiki)
 
-Jerry is a self-hosted administration and monitoring application for Apache Tomcat. It is distributed as a WAR and runs inside the Tomcat instance it manages. This wiki documents **Jerry 2.1.0** for administrators, operators and developers.
+Jerry is a self-hosted administration and monitoring application for Apache Tomcat. It is distributed as a WAR and runs inside the Tomcat instance it manages. This wiki documents **Jerry 2.1.1** for administrators, operators and developers.
 
 ![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.png)
 
