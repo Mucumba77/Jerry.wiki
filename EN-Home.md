@@ -4,7 +4,7 @@
 
 Jerry is a self-hosted administration and monitoring application for Apache Tomcat. It is distributed as a WAR and runs inside the Tomcat instance it manages. This wiki documents **Jerry 2.1.2** for administrators, operators and developers.
 
-![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.png)
+![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
 
 ## Getting started
 
