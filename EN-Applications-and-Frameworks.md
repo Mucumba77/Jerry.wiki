@@ -8,7 +8,7 @@ The **Applications** page lists deployed contexts with host, state, sessions, re
 
 Detail tabs show context and initialization parameters, servlet/filter mappings, attributes, sessions, JSPs, configuration and monitoring. Session attribute values are displayed with limits; reported sizes are estimates, not exact heap measurements. Operators can perform permitted session actions. JSP features depend on Jasper and the Tomcat work directory.
 
-![Example application monitoring](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.png)
+![Example application monitoring](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
 
 ## Spring and Quartz
 
@@ -20,7 +20,9 @@ A detected Quartz scheduler shows state, active jobs and counters for this JVM n
 
 The component view can detect supported local Spring JMS listeners and show their state, destination, active consumers and configured limits. It makes **no broker connection** and does not provide ActiveMQ broker queue depth. Timing of individual send/receive calls requires the optional adapter described in [Instrumentation](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation).
 
-![Spring, Quartz and JMS components](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-components.png)
+![Spring and Quartz components](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-components.jpg)
+
+![Local JMS listeners and Spring executors](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-jms.jpg)
 
 ## Hibernate and Spring JPA
 
