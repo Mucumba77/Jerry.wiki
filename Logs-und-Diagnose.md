@@ -1,5 +1,7 @@
 # Logs und Diagnosewerkzeuge
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Logs-and-Diagnostics)
+
 ## Log-Explorer
 
 Der Log-Explorer zeigt aktuelle und ältere Dateien aus den für Jerry freigegebenen Log-Wurzeln. Dateien auswählen, im geöffneten Log blättern oder mehrere markierte Dateien gemeinsam durchsuchen. Unterstützt werden auch rotierte und `.gz`-Dateien; Live-Tail gilt für aktuelle unkomprimierte Dateien. Mehrzeilige Stacktraces können als zusammengehörige Einträge betrachtet werden.
