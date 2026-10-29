@@ -24,6 +24,8 @@ Tomcat 8.5 und 10.0 sind nicht mehr unterstützt. Für neue Installationen nach 
 4. Tomcat starten beziehungsweise das Deployment abwarten und `https://SERVER:PORT/jerry/` über einen geschützten administrativen Zugang öffnen.
 5. Mit den **eigenen Realm-Zugangsdaten** anmelden. Jerry installiert weder Konto noch Passwort.
 
+![Jerry-Anmeldeseite](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/login.jpg)
+
 Die WAR enthält einen Context mit `privileged="true"`, den Jerry für die Tomcat-Integration benötigt. Überschreibt eine externe Context-Datei diese Einstellung oder wird die Context-Konfiguration extern verwaltet, kann [docs/jerry.xml](https://github.com/Mucumba77/Jerry/blob/main/docs/jerry.xml) als `$CATALINA_BASE/conf/Catalina/localhost/jerry.xml` dienen. Tomcat beschreibt die Bedeutung von [`privileged`](https://tomcat.apache.org/tomcat-11.0-doc/config/context.html). Der Tomcat-Prozess muss das Datenverzeichnis schreiben und freigegebene Log-Verzeichnisse lesen dürfen.
 
 ## Konfiguration und HTTPS
