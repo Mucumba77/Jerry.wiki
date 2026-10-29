@@ -8,7 +8,7 @@ Unter **Anwendungen** listet Jerry die bereitgestellten Contexts mit Host, Statu
 
 Die Detailreiter zeigen unter anderem Context- und Initialisierungsparameter, Servlet-/Filter-Mappings, Attribute, Sessions, JSPs, Konfiguration und Monitoring. Session-Attributwerte werden begrenzt dargestellt; angezeigte Größen sind Schätzungen, keine exakte Heap-Analyse. Operatoren können berechtigte Session-Aktionen ausführen. JSP-Funktionen hängen von Jasper und dem Tomcat-Work-Verzeichnis ab.
 
-![Beispiel für Anwendungsüberwachung](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.png)
+![Beispiel für Anwendungsüberwachung](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
 
 ## Spring und Quartz
 
@@ -20,7 +20,9 @@ Ein erkannter Quartz-Scheduler zeigt Zustand, aktive Jobs und Zähler dieses JVM
 
 Die Komponentenansicht kann unterstützte lokale Spring-JMS-Listener erkennen und deren Zustand, Destination, aktive Consumer sowie konfigurierte Grenzen anzeigen. Sie stellt **keine Brokerverbindung** her und liefert keine Queue-Tiefe des ActiveMQ-Brokers. Laufzeiten einzelner Sendungen oder Empfänge benötigen den optionalen Adapter in [[HTTP-JMS-und-SQL-Instrumentierung]].
 
-![Spring-, Quartz- und JMS-Komponenten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-components.png)
+![Spring- und Quartz-Komponenten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-components.jpg)
+
+![Lokale JMS-Listener und Spring-Executoren](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-jms.jpg)
 
 ## Hibernate und Spring JPA
 
