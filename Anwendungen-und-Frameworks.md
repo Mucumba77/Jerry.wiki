@@ -1,5 +1,7 @@
 # Anwendungen, JMX und Frameworks
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Applications-and-Frameworks)
+
 ## Anwendungen verwalten
 
 Unter **Anwendungen** listet Jerry die bereitgestellten Contexts mit Host, Status, Sessions, Request-Zählern und Monitoring-Betriebsart. Ein Kontext öffnet seine Detailansicht. Je nach Rolle und Tomcat-Fähigkeiten stehen Start, Stop, Reload, WAR-Deployment und Undeployment zur Verfügung; diese Eingriffe betreffen laufende Anwendungen. Jerry verwaltet sich nicht selbst wie eine fremde Anwendung.
