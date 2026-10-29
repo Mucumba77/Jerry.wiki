@@ -8,11 +8,11 @@ Eingehende Servlet-Requests und erkannte Quartz-Ausführungen können in **Erwei
 
 Die [Releases](https://github.com/Mucumba77/Jerry/releases) enthalten passende JARs; die Anwendungsansicht bietet ebenfalls einen Download. Die Anwendung stellt Servlet-, JMS- und gegebenenfalls Spring-APIs selbst bereit. Pro Anwendung nur die passende Variante verwenden:
 
-| Adapter 2.1.1 | Servlet | JMS |
+| Adapter 2.1.2 | Servlet | JMS |
 | --- | --- | --- |
-| `jerry-instrumentation-2.1.1-javax.jar` | `javax.servlet` | `javax.jms` |
-| `jerry-instrumentation-2.1.1-jakarta.jar` | `jakarta.servlet` | `jakarta.jms` |
-| `jerry-instrumentation-2.1.1-jakarta-servlet-javax-jms.jar` | `jakarta.servlet` | `javax.jms` |
+| `jerry-instrumentation-2.1.2-javax.jar` | `javax.servlet` | `javax.jms` |
+| `jerry-instrumentation-2.1.2-jakarta.jar` | `jakarta.servlet` | `jakarta.jms` |
+| `jerry-instrumentation-2.1.2-jakarta-servlet-javax-jms.jar` | `jakarta.servlet` | `javax.jms` |
 
 Die ersten beiden Varianten passen typischerweise zu Tomcat 8.5/9 beziehungsweise 10/11. Die dritte unterstützt Jakarta-Servlets mit älterem `javax.jms`-Client. Adapter und Jerry müssen dieselbe Hauptversion haben. Die genaue Provider-/Spring-Kompatibilität im Zielsystem prüfen, insbesondere bei proprietären Casts und `unwrap`.
 
