@@ -1,5 +1,7 @@
 # Optionales HTTP-, JMS- und SQL-Monitoring
 
+**Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation)
+
 Eingehende Servlet-Requests und erkannte Quartz-Ausführungen können in **Erweitert** ohne zusätzlichen Client-Adapter erfasst werden. Ausgehende HTTP-Aufrufe, lokale JMS-Clients und JDBC-Aufrufe müssen dagegen bewusst **in der überwachten Anwendung** angebunden werden. Jerry ersetzt nicht automatisch deren Clients oder Datenquellen.
 
 ## Passenden Adapter wählen
