@@ -8,7 +8,7 @@ Die Datenquellenansicht listet erkannte lokale/globale Tomcat-JNDI-Ressourcen so
 
 Verbindungstest und unterstützter Pool-Reset hängen von Berechtigung und Anbieter ab. Ein Reset kann laufende Anwendungen beeinflussen. Über **SQL öffnen** lässt sich eine Quelle im Arbeitsplatz auswählen. Der benötigte JDBC-Treiber muss zur Laufzeit passen und für Tomcat sichtbar sein. Eine direkte Quelle wird in [[Konfiguration]] beschrieben.
 
-![Datenquellen und Poolwerte](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/datasources.png)
+![Datenquellen und Poolwerte](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/datasources.jpg)
 
 ## Verbindung öffnen
 
@@ -16,7 +16,7 @@ Verbindungstest und unterstützter Pool-Reset hängen von Berechtigung und Anbie
 2. Jeder Tab erhält eine **eigene serverseitige JDBC-Verbindung**. Autocommit ist beim Öffnen ausgeschaltet. Die erlaubten Aktionen richten sich nach Jerry-Rolle und den echten Rechten des Datenbankkontos.
 3. Das vom Treiber gemeldete Verbindungsschema beziehungsweise bei MySQL/MariaDB der Katalog wird nach Möglichkeit vorausgewählt. Kann kein eindeutiges Schema ermittelt werden, ein Schema im Browser wählen. Die Browserauswahl allein ändert das Verbindungsschema nicht; eine ausdrückliche Aktion setzt es, sofern der Treiber das unterstützt.
 
-![SQL-Arbeitsplatz mit Testdaten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/sql-workspace.png)
+![SQL-Arbeitsplatz mit Testdaten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/sql-workspace.jpg)
 
 ## Schreiben, ausführen und vervollständigen
 
