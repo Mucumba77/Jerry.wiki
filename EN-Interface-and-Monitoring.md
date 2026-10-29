@@ -6,7 +6,7 @@
 
 The sidebar provides access to the dashboard, applications, memory and GC, request processors, connectors, threads, cluster, SQL, data sources, Log Explorer, certificates and system diagnostics. Depending on the view, tables offer filters, sorting and column options. Use the header to choose a language and light or dark theme. Language selection is stored locally in the browser; translations are machine-assisted, and some dynamic messages may remain in their original language.
 
-![Dashboard](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
 
 ## Dashboard and history
 
@@ -24,7 +24,7 @@ The view displays heap and non-heap, JVM memory pools, available buffers and gar
 
 Request processors provide a snapshot of active Tomcat requests, including phase, thread, method, duration, URI and available byte/client values. Depending on the application, these details may be sensitive.
 
-![Connector view](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/connectors.png)
+![Connector view](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/connectors.jpg)
 
 The connector view compares completed requests, errors, durations and upload/download rates. Select a connector to see its history and transfer volume. Totals are cumulative Tomcat counters since connector start or reset; period volumes are derived from differences in **available** history. Detected restarts and counter resets are not shown as negative traffic. Short spikes between samples can be missed, and Ethernet/TCP/TLS overhead is not included.
 
@@ -44,6 +44,6 @@ Under **Applications → application → Monitoring**, an administrator can sele
 2. **Extended:** enabled per application, with aggregated Servlet/Quartz durations and detected framework components; this persistent selection survives restart.
 3. **Diagnostic:** limited individual events for a bounded time. When it expires or is stopped, the previous Basic/Extended setting resumes; diagnostics do not continue after restart.
 
-![Monitoring modes](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.png)
+![Monitoring modes](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
 
 P95/P99 are histogram **upper bounds** since the beginning of the measurement window, not exact percentiles for the globally selected chart period. Buffers and collector budgets are bounded; details may be dropped under load. Additional overhead depends on throughput and components and should be measured under representative load. See [Applications and frameworks](https://github.com/Mucumba77/Jerry/wiki/EN-Applications-and-Frameworks) and [Instrumentation](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation).
