@@ -10,6 +10,12 @@ Detail tabs show context and initialization parameters, servlet/filter mappings,
 
 ![Example application monitoring](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
 
+## After deployment
+
+Jerry waits up to three additional seconds for the context to start after the deployer returns. If startup is unconfirmed, check the context state and startup log first. The WAR and a stopped context may remain. Use [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics) to compare the intervals around deployment.
+
+Under **Monitoring**, an administrator can enable automatic diagnosis for an extended application. Switching to **Basic** removes the opt-in.
+
 ## Spring and Quartz
 
 Enable **Extended** for the application and wait for the next collector run. Jerry examines existing Spring web application contexts and already initialized singletons; it does not instantiate lazy beans. Supported Spring executor pools show values such as active threads and queued tasks.

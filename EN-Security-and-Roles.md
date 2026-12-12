@@ -40,3 +40,9 @@ This is not a preinstalled account. Configure and reload the Realm or restart th
 Jerry records administrative actions with user, action, target and result. SQL is referenced in audit records by a fingerprint rather than plaintext; personal SQL history and deliberately saved scripts do contain the entered SQL. Optional application monitoring does not record SQL text, SQL parameters, HTTP URLs/headers/bodies or JMS message contents. Other features, including Log Explorer and request processors, can nevertheless display operationally sensitive information.
 
 See also [Installation](https://github.com/Mucumba77/Jerry/wiki/EN-Installation), [Data sources and SQL](https://github.com/Mucumba77/Jerry/wiki/EN-Data-Sources-and-SQL), [Operations and troubleshooting](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting) and the [security policy](https://github.com/Mucumba77/Jerry/blob/main/SECURITY.md).
+
+## Access and diagnostic data
+
+Operators and administrators can open the incident timeline. Administrators control automatic diagnostics per application and access the upgrade comparison. Review application names, timestamps and operational data before sharing a report. The local `incidents.json` journal includes thread samples. Restrict access to the data directory.
+
+The prompts enabled by `environment.production=true` complement permission checks. Database grants determine which statements the account can run.

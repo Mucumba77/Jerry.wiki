@@ -42,3 +42,9 @@ Jerry protokolliert administrative Aktionen mit Benutzer, Aktion, Ziel und Ergeb
 ## Siehe auch
 
 [[Installation]] · [[Datenquellen-und-SQL]] · [[Betrieb-und-Fehlerbehebung]] · [Security Policy](https://github.com/Mucumba77/Jerry/blob/main/SECURITY.md)
+
+## Rechte und Diagnosedaten
+
+Operatoren und Administratoren können die Störungszeitachse öffnen. Administratoren steuern die automatische Diagnose pro Anwendung und den Upgrade-Vergleich. Prüfe vor dem Teilen eines Berichts die enthaltenen Anwendungsnamen, Zeitpunkte und Betriebsdaten. Das lokale Journal `incidents.json` enthält auch Thread-Stichproben. Beschränke den Zugriff auf das Datenverzeichnis.
+
+Die Bestätigungen mit `environment.production=true` ergänzen die Rechteprüfung. Die Datenbank entscheidet, welche Anweisungen das Konto ausführen darf.

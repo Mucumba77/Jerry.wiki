@@ -4,6 +4,8 @@
 
 ## Log-Explorer
 
+Aus der [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Stoerungszeitachse-und-Diagnose) kannst du das gesamte Zeitfenster oder eine Minute vor und nach einem Messpunkt übernehmen. Wähle anschließend die Logdateien und starte die Suche. Prüfe bei fehlenden Treffern das Zeitstempelformat und die Zeitzone.
+
 Der Log-Explorer zeigt aktuelle und ältere Dateien aus den für Jerry freigegebenen Log-Wurzeln. Dateien auswählen, im geöffneten Log blättern oder mehrere markierte Dateien gemeinsam durchsuchen. Unterstützt werden auch rotierte und `.gz`-Dateien; Live-Tail gilt für aktuelle unkomprimierte Dateien. Mehrzeilige Stacktraces können als zusammengehörige Einträge betrachtet werden.
 
 ![Log-Explorer mit Testlogs](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/logs.jpg)
@@ -31,3 +33,5 @@ Administratoren können verfügbare Connector-Key-/Truststores und den Systemtru
 Diese Ansicht bündelt unter anderem System-/JVM-Informationen, lokale Schwellenwertregeln und den administrativen **Quick Check**. Der Quick Check prüft verfügbare Adapter und Plattformdaten, Datenverzeichnis, gestoppte Anwendungen, Deadlocks und ausgewählte Monitoring-/SQL-Ressourcen; er ersetzt keine vollständige fachliche oder produktive Lastprüfung. Ein Wrapper-Neustart setzt einen vorhandenen unterstützten Wrapper und eine ausdrückliche Konfiguration voraus und ist standardmäßig ausgeschaltet.
 
 Weitere Vorgehensweisen bei fehlenden Werten stehen in [[Betrieb-und-Fehlerbehebung]].
+
+Der [Upgrade-Vergleich](https://github.com/Mucumba77/Jerry/wiki/Betrieb-und-Fehlerbehebung) unter **System & Diagnose** vergleicht das Inventar zweier Tomcat-Instanzen.

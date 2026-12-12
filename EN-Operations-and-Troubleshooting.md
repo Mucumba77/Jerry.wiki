@@ -2,6 +2,16 @@
 
 **English** · [Deutsch](https://github.com/Mucumba77/Jerry/wiki/Betrieb-und-Fehlerbehebung)
 
+## Compare two Tomcat installations
+
+Both instances need Jerry 2.4 or later and administrator access.
+
+1. Open **System & Diagnostics → Upgrade comparison** on the original instance. Check the preview and download the inventory.
+2. Open the same view on the target and select the file. The browser compares it locally.
+3. Review differences in Java, Tomcat, Servlet API, connectors, JNDI names, pool limits and monitoring integration. Test application startup and load separately.
+
+For a new application version on one instance, use [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics) to compare measurements before and after the deployment.
+
 ## Operations and backups
 
 - Finish open SQL work before upgrading. Uncommitted transactions and active diagnostic windows do not transfer to another process.

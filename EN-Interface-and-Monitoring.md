@@ -4,7 +4,7 @@
 
 ## Navigation and preferences
 
-The sidebar provides access to the dashboard, applications, memory and GC, request processors, connectors, threads, cluster, SQL, data sources, Log Explorer, certificates and system diagnostics. Depending on the view, tables offer filters, sorting and column options. Use the header to choose a language and light or dark theme. Language selection is stored locally in the browser; translations are machine-assisted, and some dynamic messages may remain in their original language.
+The sidebar provides access to the dashboard, applications, incident timeline, memory and GC, request processors, connectors, threads, cluster, SQL, data sources, Log Explorer, certificates and system diagnostics. Depending on the view, tables offer filters, sorting and column options. Use the header to choose a language and light or dark theme. Language selection is stored locally in the browser; translations are machine-assisted, and some dynamic messages may remain in their original language.
 
 ![Dashboard](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
 
@@ -12,7 +12,7 @@ The sidebar provides access to the dashboard, applications, memory and GC, reque
 
 The dashboard summarizes instance health, local alerts, JVM heap, request throughput, busy connector workers and process CPU. Selecting an application opens its details if your role permits that view.
 
-Choose a period globally or on each chart: 15 minutes, 1, 6, 12 or 24 hours, or 7 or 30 days. Jerry stores the selection in the browser. Measurements exist only after collection starts; a long period contains only available history. Charts may downsample points, break lines at detected gaps, and export the **displayed** points to CSV with UTC timestamps. Missing values appear as `—`; they are not zero.
+Set the range for all charts at the top of the page. Choose 15 minutes, 1, 6, 12 or 24 hours, or 7 or 30 days. The browser remembers the selection. Bands show stored minima and maxima. Rates are weighted by observed time. Missing values appear as `—`. CSV contains the displayed samples with UTC timestamps and resolution when available.
 
 Use the arrow keys and Home/End to select chart points. The default collection interval is ten seconds; retention and limits are described in [Configuration](https://github.com/Mucumba77/Jerry/wiki/EN-Configuration).
 
@@ -37,6 +37,8 @@ Under **System & Diagnostics**, administrators can configure rules for JVM heap,
 Alerts are local to Jerry; it does not send email or external notifications for them. Pool history begins once Jerry has discovered a pool. Background collection does not borrow database connections.
 
 ## Three modes per application
+
+Investigate a warning with [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics). In **Extended** mode administrators can opt individual applications into automatic diagnosis. It is off by default.
 
 Under **Applications → application → Monitoring**, an administrator can select:
 

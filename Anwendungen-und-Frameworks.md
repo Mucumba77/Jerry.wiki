@@ -10,6 +10,12 @@ Die Detailreiter zeigen unter anderem Context- und Initialisierungsparameter, Se
 
 ![Beispiel für Anwendungsüberwachung](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
 
+## Nach einem Deployment
+
+Jerry wartet nach der Rückmeldung des Deployers bis zu drei weitere Sekunden auf die Bestätigung, dass der Context gestartet ist. Bleibt die Bestätigung aus, prüfe zuerst den Status und das Startprotokoll. Die WAR und ein gestoppter Context können erhalten bleiben. Prüfe die [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Stoerungszeitachse-und-Diagnose) für einen Vorher-Nachher-Vergleich.
+
+Unter **Monitoring** kann ein Administrator für eine erweiterte Anwendung die automatische Diagnose aktivieren. Ein Wechsel zu **Basis** entfernt diese Freigabe.
+
 ## Spring und Quartz
 
 Für die Anwendung **Erweitert** aktivieren und den nächsten Collector-Lauf abwarten. Jerry untersucht vorhandene Spring-WebApplicationContexts und bereits initialisierte Singletons. Lazy Beans werden nicht erzeugt. Unterstützte Spring-Executor-Pools zeigen unter anderem aktive Threads und wartende Aufgaben.

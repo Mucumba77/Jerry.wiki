@@ -2,6 +2,16 @@
 
 **Deutsch** · [English](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting)
 
+## Zwei Tomcat-Installationen vergleichen
+
+Beide Instanzen benötigen Jerry ab 2.4 und Administratorzugriff.
+
+1. Öffne auf der bisherigen Instanz **System & Diagnose → Upgrade-Vergleich**, prüfe die Vorschau und lade das Inventar herunter.
+2. Öffne auf der Zielinstanz dieselbe Ansicht und wähle die Datei. Der Browser vergleicht sie lokal.
+3. Prüfe Abweichungen bei Java, Tomcat, Servlet-API, Connectoren, JNDI-Namen, Poolgrenzen und Monitoring-Anbindung. Prüfe danach, ob die Anwendungen starten und unter Last wie erwartet reagieren.
+
+Bei einem Versionswechsel innerhalb einer Instanz hilft die [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Stoerungszeitachse-und-Diagnose) mit einem Vergleich der Messwerte vor und nach dem Deployment.
+
 ## Betrieb und Sicherung
 
 - Vor einem Upgrade offene SQL-Arbeit abschließen. Nicht bestätigte Transaktionen und aktive Diagnosefenster werden nicht auf einen anderen Prozess übertragen.

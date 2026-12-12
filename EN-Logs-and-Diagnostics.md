@@ -4,6 +4,8 @@
 
 ## Log Explorer
 
+From [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics), carry over the full time window or one minute on either side of a sample. Select the log files and start the search. Check timestamp parsing and the configured time zone if results are missing.
+
 Log Explorer shows current and older files under Jerry's allowed log roots. Select files to browse or search several marked files together. Rotated and `.gz` files are supported; live tail applies to current uncompressed files. Multiline stack traces can be viewed as related entries.
 
 ![Log Explorer with test logs](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/logs.jpg)
@@ -31,3 +33,5 @@ Administrators can inspect available connector key/truststores and the system tr
 This view includes system/JVM information, local threshold rules and an administrative **Quick Check**. The check examines available adapters and platform data, the data directory, stopped applications, deadlocks and selected monitoring/SQL resources. It does not replace a complete functional or production load test. Wrapper restart requires an existing supported wrapper and explicit configuration; it is disabled by default.
 
 See [Operations and troubleshooting](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting) for missing values and other common problems.
+
+See [Upgrade comparison](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting) under **System & Diagnostics** to compare two Tomcat inventories.

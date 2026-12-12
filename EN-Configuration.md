@@ -32,6 +32,7 @@ Use `https.required=true` only when Tomcat recognizes the original connection as
 | `monitor.history.days` | 30 | Retention of aggregated history, in days. |
 | `monitor.disk.mb` | 256 | Shared disk limit for history. |
 | `monitor.pool.interval.seconds` | 30 | Sampling interval for observed pools; range 10–300 seconds. |
+| `monitor.auto.seconds` | 60 | Automatic diagnostic duration in seconds, 10–300. Opt in separately per application. |
 | `monitor.diagnostic.maxSeconds` | 900 | Maximum duration of a diagnostic run. |
 | `monitor.diagnostic.maxApplications` | 2 | Maximum number of simultaneous diagnostics. |
 | `monitor.diagnostic.samplePercent` | 1 | Sample percentage of successful requests; errors are preferentially captured. |
@@ -42,6 +43,17 @@ Use `https.required=true` only when Tomcat recognizes the original connection as
 Diagnostic and collector settings bound additional work but do not guarantee a fixed overhead. See [Interface and monitoring](https://github.com/Mucumba77/Jerry/wiki/EN-Interface-and-Monitoring) and [HTTP, JMS and SQL instrumentation](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation).
 
 ## SQL and logs
+
+| Setting | Default | Effect |
+| --- | --- | --- |
+| `environment.name` | `Tomcat` | Display name for the instance. |
+| `environment.production` | `false` | Requires confirmation before opening and using writable SQL connections. |
+| `sql.open.workers` | `4` | Parallel connection attempts, configurable from 2 to 16. |
+| `sql.open.timeout.seconds` | `15` | Connection acquisition timeout in seconds, from 1 to 120. |
+| `sql.history.enabled` | `true` | Personal history contains SQL text and literals. |
+| `sql.history.days` | `30` | Retain history for 1–365 days. Cleanup runs on load and save. |
+
+Give each environment a separate `data.dir`. Changing the label alone does not isolate data. Saved scripts are separate from history.
 
 Important defaults include `sql.workers=4`, `sql.sessions.max=16`, `sql.sessions.perSource=4`, `sql.idle.minutes=5`, `sql.transaction.minutes=15`, `sql.queryTimeout.max=600` and `sql.export.rows.max=1000000`. Result size, spool storage and cell length are also limited; consult the template for details.
 

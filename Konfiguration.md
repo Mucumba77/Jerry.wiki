@@ -32,6 +32,7 @@ https.required=true
 | `monitor.history.days` | 30 | Aufbewahrung aggregierter Historie in Tagen. |
 | `monitor.disk.mb` | 256 | Gemeinsames Speicherlimit für die Historie. |
 | `monitor.pool.interval.seconds` | 30 | Abfrageintervall beobachteter Pools; Bereich 10–300 Sekunden. |
+| `monitor.auto.seconds` | 60 | Dauer der automatischen Diagnose in Sekunden, 10–300. Die Freigabe erfolgt pro Anwendung. |
 | `monitor.diagnostic.maxSeconds` | 900 | Höchstdauer einer Diagnose. |
 | `monitor.diagnostic.maxApplications` | 2 | Maximale Zahl gleichzeitiger Diagnosen. |
 | `monitor.diagnostic.samplePercent` | 1 | Stichprobe erfolgreicher Requests; Fehler werden bevorzugt erfasst. |
@@ -42,6 +43,17 @@ https.required=true
 Die Diagnose- und Collector-Einstellungen begrenzen zusätzliche Arbeit, garantieren aber keinen festen Overhead. [[Oberflaeche-und-Monitoring]] und [[HTTP-JMS-und-SQL-Instrumentierung]] erläutern die Wirkung.
 
 ## SQL und Logs
+
+| Einstellung | Standard | Wirkung |
+| --- | --- | --- |
+| `environment.name` | `Tomcat` | Anzeigename für diese Instanz. |
+| `environment.production` | `false` | Bestätigung vor dem Öffnen und Verwenden schreibfähiger SQL-Verbindungen. |
+| `sql.open.workers` | `4` | Parallele Verbindungsversuche, einstellbar von 2 bis 16. |
+| `sql.open.timeout.seconds` | `15` | Wartezeit für einen Verbindungsaufbau in Sekunden, 1 bis 120. |
+| `sql.history.enabled` | `true` | Persönlicher Verlauf mit vollständigem SQL-Text und Literalen. |
+| `sql.history.days` | `30` | Aufbewahrung von 1 bis 365 Tagen. Bereinigung beim Laden und Speichern. |
+
+Verwende pro Umgebung ein getrenntes `data.dir`. Die Bezeichnung allein trennt keine Daten. Gespeicherte Skripte bleiben vom Verlauf unabhängig.
 
 Wichtige Standardwerte: `sql.workers=4`, `sql.sessions.max=16`, `sql.sessions.perSource=4`, `sql.idle.minutes=5`, `sql.transaction.minutes=15`, `sql.queryTimeout.max=600` und `sql.export.rows.max=1000000`. Ergebnisgrößen, Spool-Platz und Zelllängen sind ebenfalls begrenzt; maßgeblich ist die Vorlage.
 

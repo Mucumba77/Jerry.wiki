@@ -8,11 +8,11 @@ Eingehende Servlet-Requests und erkannte Quartz-Ausführungen können in **Erwei
 
 Die [Releases](https://github.com/Mucumba77/Jerry/releases) enthalten passende JARs; die Anwendungsansicht bietet ebenfalls einen Download. Die Anwendung stellt Servlet-, JMS- und gegebenenfalls Spring-APIs selbst bereit. Pro Anwendung nur die passende Variante verwenden:
 
-| Adapter 2.1.2 | Servlet | JMS |
+| Adapter 2.4.0 | Servlet | JMS |
 | --- | --- | --- |
-| `jerry-instrumentation-2.1.2-javax.jar` | `javax.servlet` | `javax.jms` |
-| `jerry-instrumentation-2.1.2-jakarta.jar` | `jakarta.servlet` | `jakarta.jms` |
-| `jerry-instrumentation-2.1.2-jakarta-servlet-javax-jms.jar` | `jakarta.servlet` | `javax.jms` |
+| [`jerry-instrumentation-2.4.0-javax.jar`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-instrumentation-2.4.0-javax.jar) | `javax.servlet` | `javax.jms` |
+| [`jerry-instrumentation-2.4.0-jakarta.jar`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-instrumentation-2.4.0-jakarta.jar) | `jakarta.servlet` | `jakarta.jms` |
+| [`jerry-instrumentation-2.4.0-jakarta-servlet-javax-jms.jar`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-instrumentation-2.4.0-jakarta-servlet-javax-jms.jar) | `jakarta.servlet` | `javax.jms` |
 
 Die ersten beiden Varianten passen typischerweise zu Tomcat 8.5/9 beziehungsweise 10/11. Die dritte unterstützt Jakarta-Servlets mit älterem `javax.jms`-Client. Adapter und Jerry müssen dieselbe Hauptversion haben. Die genaue Provider-/Spring-Kompatibilität im Zielsystem prüfen, insbesondere bei proprietären Casts und `unwrap`.
 
@@ -27,7 +27,13 @@ DataSource monitored = JerryMonitor.dataSource(servletContext, existingDataSourc
 // monitored an JdbcTemplate oder EntityManagerFactory übergeben
 ```
 
-Gemessen werden JDBC-`execute*`-Aufrufe, nicht die Verbindungsaufnahme oder das Lesen des ResultSets. SQL-Text und Parameter werden nicht aufgezeichnet. Der Adapter öffnet selbst keine Verbindung. Hersteller-APIs oder `unwrap` können an der Umhüllung vorbeigehen.
+Der Adapter 2.4 erfasst drei Zeiten getrennt.
+
+- `SQL_WAIT` misst die Zeit für `getConnection()` einschließlich eines möglichen Verbindungsaufbaus.
+- `SQL_HOLD` misst, wie lange die Anwendung die Verbindung bis zum Schließen hält.
+- `SQL` misst JDBC-Aufrufe wie `executeQuery()`. Das spätere Lesen des ResultSets gehört nicht zur Ausführungszeit.
+
+Die Haltedauer kann mehrere Anweisungen enthalten. Addiere diese Zeiten deshalb nicht zu einer Gesamtlaufzeit. Der Adapter erfasst keine SQL-Texte oder Parameter. Über `unwrap` kann Code am Adapter vorbeilaufen.
 
 ## JMS
 
@@ -63,3 +69,13 @@ Erfasst werden freigegebene Methoden, Status und Laufzeit, keine URLs, Header od
 ## Aufwand und Grenzen
 
 Im Basisbetrieb entsteht durch eingebaute Adapter ein kleiner lokaler Prüfaufruf. Erweitert zählt und aggregiert instrumentierte Operationen; Diagnose erfasst zusätzlich begrenzte Einzelereignisse und bevorzugt Fehler. Es gibt feste Gruppen-/Puffergrenzen, keine unbegrenzte Aufzeichnung. Das ist keine feste Performance-Zusage: Aufwand und Treiberverhalten mit repräsentativem Durchsatz messen. Konkrete Beispiele und Varianten stehen auch in der [Instrumentierungsreferenz](https://github.com/Mucumba77/Jerry/blob/main/docs/instrumentation.md).
+
+## Aufrufe über Thread-Grenzen zuordnen
+
+Erfasse während der Diagnose den Kontext im aufrufenden Thread, bevor du die Aufgabe abgibst.
+
+```java
+executor.execute(JerryMonitor.wrap(servletContext, task));
+```
+
+Öffne [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Stoerungszeitachse-und-Diagnose) und wähle unter **Aufrufkette** eine Zeile, um nach Trace-ID zu filtern. Die Zuordnung gilt innerhalb einer Anwendung. Jerry setzt keine Trace-Header und verfolgt Nachrichten nicht durch den Broker.

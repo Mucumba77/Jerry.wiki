@@ -2,9 +2,19 @@
 
 **English** · [Deutsch](https://github.com/Mucumba77/Jerry/wiki)
 
-Jerry is a self-hosted administration and monitoring application for Apache Tomcat. It is distributed as a WAR and runs inside the Tomcat instance it manages. This wiki documents **Jerry 2.1.2** for administrators, operators and developers.
+Jerry is a self-hosted administration and monitoring application for Apache Tomcat. It is distributed as a WAR and runs inside the Tomcat instance it manages. This wiki documents **Jerry 2.4.0** for administrators, operators and developers.
+
+## New in 2.4.0
+
+- [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics) connects alerts to deployments, pools and logs. Automatic diagnosis is disabled by default.
+- The [SQL workspace](https://github.com/Mucumba77/Jerry/wiki/EN-Data-Sources-and-SQL) keeps your draft when reconnecting an expired tab and can ask for confirmation in production.
+- [Upgrade comparison](https://github.com/Mucumba77/Jerry/wiki/EN-Operations-and-Troubleshooting) compares two Tomcat inventories locally in your browser.
+
+[WARs and checksums](https://github.com/Mucumba77/Jerry/releases/tag/v2.4.0)
 
 ![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
+
+_The screenshots in this guide show Jerry 2.1.2. In 2.4.0 the range selector at the top controls all charts._
 
 ## Getting started
 

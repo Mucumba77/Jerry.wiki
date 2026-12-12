@@ -4,17 +4,39 @@
 
 ## Passende Distribution auswählen
 
-Die [Releases](https://github.com/Mucumba77/Jerry/releases) enthalten pro Plattform eine WAR und eine SHA-256-Datei. Für Version 2.1.2:
+Lade die passende WAR aus [Jerry 2.4.0](https://github.com/Mucumba77/Jerry/releases/tag/v2.4.0) herunter. Vergleiche vor dem Deployment den SHA-256-Wert.
 
 | Datei | Tomcat | Mindest-Java | Servlet-API |
 | --- | --- | --- | --- |
-| `jerry-2.1.2-tomcat85.war` | 8.5 | 8 | `javax` |
-| `jerry-2.1.2-tomcat9.war` | 9.0 | 8 | `javax` |
-| `jerry-2.1.2-tomcat100.war` | 10.0 | 8 | `jakarta` |
-| `jerry-2.1.2-tomcat101.war` | 10.1 | 11 | `jakarta` |
-| `jerry-2.1.2-tomcat11.war` | 11.0 | 17 | `jakarta` |
+| [`jerry-2.4.0-tomcat85.war`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat85.war) · [SHA-256](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat85.war.sha256) | 8.5 | 8 | `javax` |
+| [`jerry-2.4.0-tomcat9.war`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat9.war) · [SHA-256](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat9.war.sha256) | 9.0 | 8 | `javax` |
+| [`jerry-2.4.0-tomcat100.war`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat100.war) · [SHA-256](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat100.war.sha256) | 10.0 | 8 | `jakarta` |
+| [`jerry-2.4.0-tomcat101.war`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat101.war) · [SHA-256](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat101.war.sha256) | 10.1 | 11 | `jakarta` |
+| [`jerry-2.4.0-tomcat11.war`](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat11.war) · [SHA-256](https://github.com/Mucumba77/Jerry/releases/download/v2.4.0/jerry-2.4.0-tomcat11.war.sha256) | 11.0 | 17 | `jakarta` |
 
-Tomcat 8.5 und 10.0 sind nicht mehr unterstützt. Für neue Installationen nach Möglichkeit eine unterstützte Tomcat-Version wählen. Die tatsächlichen Kombinationen und Einschränkungen sind in der [Tomcat-Versionsübersicht](https://tomcat.apache.org/whichversion) beschrieben. Jerry 2.1.2 wurde funktional mit Tomcat 8.5.100, 9.0.123, 10.0.27, 10.1.61 und 11.0.27 in Testumgebungen geprüft; dies ist keine Zusicherung für alle Patchstände und Drittanbieter.
+Die WAR für Tomcat 11 wird direkt gegen Java 17 und Servlet 6.1 kompiliert. Für Tomcat 10 gibt es getrennte Builds für 10.0 und 10.1.
+
+Tomcat 8.5 und 10.0 sind nicht mehr unterstützt. Für neue Installationen nach Möglichkeit eine unterstützte Tomcat-Version wählen. Die tatsächlichen Kombinationen und Einschränkungen sind in der [Tomcat-Versionsübersicht](https://tomcat.apache.org/whichversion) beschrieben. Jerry 2.4.0 wurde funktional mit Tomcat 8.5.100, 9.0.123, 10.0.27, 10.1.61 und 11.0.27 in Testumgebungen geprüft; dies ist keine Zusicherung für alle Patchstände und Drittanbieter.
+
+## Prüfsumme vergleichen
+
+Speichere die WAR und ihre gleichnamige `.sha256`-Datei im selben Verzeichnis. Dieses Beispiel prüft die Tomcat-11-WAR. Passe den Dateinamen für andere Plattformen an.
+
+**Linux**
+
+```sh
+sha256sum -c jerry-2.4.0-tomcat11.war.sha256
+```
+
+**PowerShell**
+
+```powershell
+$war = 'jerry-2.4.0-tomcat11.war'
+$expected = (Get-Content "$war.sha256" -Raw).Trim().Split(' ')[0]
+(Get-FileHash $war -Algorithm SHA256).Hash -eq $expected
+```
+
+Fahre nur bei `OK` oder `True` fort.
 
 ## WAR bereitstellen
 
@@ -35,6 +57,8 @@ Optional [jerry.properties.example](https://github.com/Mucumba77/Jerry/blob/main
 Für externen Zugriff HTTPS und die vorhandene Netzwerk- und Authentifizierungsinfrastruktur verwenden. Bei TLS-Terminierung durch einen Reverse Proxy muss Tomcat die ursprüngliche sichere Verbindung korrekt erkennen; dafür die vorhandene Connector-/RemoteIpValve-Konfiguration prüfen. `https.required=true` erst setzen, wenn Tomcat HTTPS-Anfragen korrekt als sicher erkennt. Mehr dazu in [[Konfiguration]] und [[Sicherheit-und-Rollen]].
 
 ## Upgrade
+
+Wenn auf beiden Instanzen Jerry ab 2.4 läuft, sichere vor einem Plattformwechsel zusätzlich das [Tomcat-Inventar](https://github.com/Mucumba77/Jerry/wiki/Betrieb-und-Fehlerbehebung). Für JDBC-Wartezeit und Haltedauer braucht die überwachte Anwendung den passenden Adapter 2.4.
 
 Vor dem Austausch offene SQL-Transaktionen abschließen und Konfiguration sowie `data.dir` sichern. Danach die richtige WAR ersetzen und Jerry beziehungsweise Tomcat gemäß dem eigenen Deployment-Verfahren neu starten. Aktive SQL-Sitzungen und Diagnosefenster werden nicht auf den neuen Prozess übertragen. Für die optionale Instrumentierung den Adapter der richtigen Servlet-/JMS-Welt und derselben Jerry-Hauptversion verwenden; 1.x-Adapter sind nicht mit Jerry 2.x kompatibel.
 
