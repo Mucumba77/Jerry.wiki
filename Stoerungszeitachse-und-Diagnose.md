@@ -13,6 +13,8 @@ Nach einem Deployment steigt die Antwortzeit. Öffne als Operator oder Administr
 3. Öffne den Pool über seinen Namen oder springe in den **Log-Explorer**. Der Link am einzelnen Messpunkt setzt einen Suchbereich von jeweils einer Minute davor und danach. Wähle die passenden Dateien und starte die Suche. Dafür muss Jerry die Zeitstempel im Log erkennen.
 4. Öffne die JSON-Vorschau. Der lokale Bericht enthält Anwendungsnamen, Messwerte, Ereignistypen und reduzierte Thread-Informationen. Er lässt Rohlogs, vollständige Stacks, Klassennamen, SQL-Texte, Header, Nachrichteninhalte und JDBC-URLs weg. Prüfe vor einer Weitergabe die enthaltenen Betriebsdaten.
 
+![Störungszeitachse mit Request-Rate, Antwortzeit, GC und Links zu Pool und Logs](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/incident-timeline.png)
+
 ## Deployments vergleichen
 
 Jerry prüft nach dem Aufruf des Tomcat-Deployers zusätzlich den Status des Contexts. Bis zu drei weitere Sekunden wartet Jerry auf die Bestätigung. Bei unbestätigtem Start den Anwendungsstatus kontrollieren. Nach einem Fehler können die WAR und ein gestoppter Context für die Untersuchung liegen bleiben.
@@ -34,6 +36,12 @@ Eine automatische Diagnose läuft standardmäßig 60 Sekunden. `monitor.auto.sec
 Bei 0, 2 und 5 Sekunden versucht Jerry, jeweils bis zu 16 gerade erfasste Threads mit Zustand, oberster Methode und Sperreninhaber zu lesen. Ohne laufende Aufrufe kann eine Stichprobe leer bleiben. Das lokale Journal `incidents.json` speichert bis zu 256 Marken einschließlich der Thread-Stichproben. Beim Schreiben entfernt Jerry Einträge über 30 Tage. Schütze das Datenverzeichnis vor unbefugtem Zugriff. Neustarts beenden aktive Diagnosen. Die Freigabe und die Einstellung Erweitert bleiben gespeichert.
 
 Unter **Aufrufkette** filtert ein Klick auf eine Zeile nach Trace-ID. Zuordnungen gelten lokal in derselben Anwendung. Für ausgehendes HTTP, JDBC, JMS und die explizite Weitergabe an asynchrone Aufgaben verwende den passenden [Adapter 2.4](https://github.com/Mucumba77/Jerry/wiki/HTTP-JMS-und-SQL-Instrumentierung). Bei ActiveMQ werden die Clients beobachtet. Sampling, Speichergrenzen und auslaufende Diagnosen können Lücken verursachen.
+
+### Eine Aufrufkette lesen
+
+Wähle in der Aufrufkette eine Zeile aus, um die zugehörige Trace-ID zu filtern. Die Testanwendung fängt absichtlich ausgelöste Fehler beim SQL-Aufruf, beim Senden einer JMS-Nachricht und beim ausgehenden HTTP-Aufruf ab. Deshalb endet der eingehende Request mit Status 200, obwohl einzelne Aufrufe Status 500 zeigen.
+
+![Gefilterte Aufrufkette mit SQL, JMS und ausgehenden HTTP-Aufrufen](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/call-chain.png)
 
 ## Was bedeuten die Werte?
 

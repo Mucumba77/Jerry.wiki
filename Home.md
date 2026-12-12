@@ -12,9 +12,9 @@ Jerry ist eine selbst gehostete Verwaltungs- und Monitoring-Anwendung für Apach
 
 [WARs und Prüfsummen](https://github.com/Mucumba77/Jerry/releases/tag/v2.4.0)
 
-![Jerry-Dashboard in einer Testumgebung](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
+![Jerry-Dashboard in einer Testumgebung](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/dashboard.png)
 
-_Die Beispielbilder im Wiki stammen aus Jerry 2.1.2. In 2.4.0 wählst du den Zeitraum oben für alle Diagramme._
+_Alle Aufnahmen zeigen Jerry 2.4.0 auf Tomcat 8.5.100 mit Java 8 und Beispieldaten._
 
 ## Einstieg
 

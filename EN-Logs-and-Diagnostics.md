@@ -8,7 +8,7 @@ From [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki
 
 Log Explorer shows current and older files under Jerry's allowed log roots. Select files to browse or search several marked files together. Rotated and `.gz` files are supported; live tail applies to current uncompressed files. Multiline stack traces can be viewed as related entries.
 
-![Log Explorer with test logs](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/logs.jpg)
+![Log Explorer showing a carrier warning and a successful retry in orders.log](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/logs.jpg)
 
 Search, file size, cache, output and duration are bounded. Large archives may produce a truncation or limit notice. Only paths inside configured roots are allowed; path and symlink escapes are blocked. ISO and JULI timestamps are recognized; additional formats can be defined in [Configuration](https://github.com/Mucumba77/Jerry/wiki/EN-Configuration). Logs can contain sensitive data and are subject to local access and privacy requirements.
 

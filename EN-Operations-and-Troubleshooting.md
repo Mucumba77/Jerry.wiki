@@ -10,6 +10,10 @@ Both instances need Jerry 2.4 or later and administrator access.
 2. Open the same view on the target and select the file. The browser compares it locally.
 3. Review differences in Java, Tomcat, Servlet API, connectors, JNDI names, pool limits and monitoring integration. Test application startup and load separately.
 
+The example compares the running Tomcat 8.5 instance with a sample Tomcat 11 inventory file. The differences cover Java, the Servlet API and Tomcat.
+
+![Local inventory compared with a sample Tomcat 11 file](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/upgrade-comparison.jpg)
+
 For a new application version on one instance, use [Incident timeline and diagnostics](https://github.com/Mucumba77/Jerry/wiki/EN-Incident-Timeline-and-Diagnostics) to compare measurements before and after the deployment.
 
 ## Operations and backups

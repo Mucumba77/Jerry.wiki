@@ -10,6 +10,10 @@ Beide Instanzen benötigen Jerry ab 2.4 und Administratorzugriff.
 2. Öffne auf der Zielinstanz dieselbe Ansicht und wähle die Datei. Der Browser vergleicht sie lokal.
 3. Prüfe Abweichungen bei Java, Tomcat, Servlet-API, Connectoren, JNDI-Namen, Poolgrenzen und Monitoring-Anbindung. Prüfe danach, ob die Anwendungen starten und unter Last wie erwartet reagieren.
 
+Das Beispiel vergleicht die laufende Tomcat-8.5-Instanz mit einer Beispieldatei für Tomcat 11. Die Unterschiede betreffen Java, die Servlet-API und Tomcat.
+
+![Lokaler Vergleich mit einer Tomcat-11-Beispieldatei](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/upgrade-comparison.png)
+
 Bei einem Versionswechsel innerhalb einer Instanz hilft die [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wiki/Stoerungszeitachse-und-Diagnose) mit einem Vergleich der Messwerte vor und nach dem Deployment.
 
 ## Betrieb und Sicherung

@@ -6,7 +6,7 @@
 
 Die Seitenleiste führt zu Dashboard, Anwendungen, Störungszeitachse, Speicher & GC, Requestprozessoren, Connectoren, Threads, Cluster, SQL, Datenquellen, Log-Explorer, Zertifikaten und System & Diagnose. Tabellen bieten je nach Ansicht Filter, Sortierung und Spaltenoptionen. Über die Kopfzeile lassen sich Sprache und helles/dunkles Design wählen. Die Sprachwahl wird lokal im Browser gespeichert; Übersetzungen sind maschinell unterstützt, und einzelne dynamische Meldungen können in ihrer Originalsprache bleiben.
 
-![Dashboard](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
+![Dashboard](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/dashboard.png)
 
 ## Dashboard und Historie
 
@@ -24,7 +24,7 @@ Die Ansicht zeigt Heap und Non-Heap, JVM-Speicherpools, verfügbare Puffer und G
 
 Requestprozessoren zeigen eine Momentaufnahme laufender Tomcat-Requests, etwa Phase, Thread, Methode, Laufzeit, URI und verfügbare Byte-/Clientwerte. Je nach Anwendung können diese Angaben vertraulich sein.
 
-![Connector-Ansicht](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/connectors.jpg)
+![Connector-Ansicht](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/connectors.png)
 
 Die Connector-Ansicht vergleicht abgeschlossene Requests, Fehler, Laufzeiten und Upload-/Downloadraten. Nach Auswahl eines Connectors erscheinen Verlauf und Transfervolumen. Gesamtwerte sind kumulative Tomcat-Zähler seit Connector-Start beziehungsweise Reset; Zeitraumwerte entstehen aus Differenzen der **verfügbaren** Historie. Erkannte Neustarts und Zähler-Resets werden nicht als negativer Verkehr interpretiert. Kurze Spitzen zwischen Abtastungen können fehlen, und Ethernet-/TCP-/TLS-Overhead ist nicht enthalten.
 
@@ -46,6 +46,6 @@ Unter **Anwendungen → Anwendung → Monitoring** kann ein Administrator auswä
 2. **Erweitert:** pro Anwendung freischaltbare, aggregierte Servlet-/Quartz-Laufzeiten und erkannte Framework-Komponenten; diese dauerhafte Einstellung bleibt nach Neustart erhalten.
 3. **Diagnose:** zusätzliche Einzelereignisse für eine begrenzte Zeit. Nach Ablauf oder Abbruch gilt wieder die zuvor gewählte Basis-/Erweitert-Einstellung; eine Diagnose wird nach Neustart nicht fortgesetzt.
 
-![Monitoring-Betriebsarten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
+![Monitoring-Betriebsarten](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/application-monitoring.png)
 
 P95/P99 sind Histogramm-**Obergrenzen** seit Beginn des jeweiligen Messfensters, keine exakten Perzentile für den global ausgewählten Diagrammzeitraum. Puffer und Collector-Budgets sind begrenzt; Details können bei Überlast verworfen werden. Zusätzlicher Aufwand hängt vom Durchsatz und den Komponenten ab und sollte unter repräsentativer Last gemessen werden. Weitere Details: [[Anwendungen-und-Frameworks]] und [[HTTP-JMS-und-SQL-Instrumentierung]].

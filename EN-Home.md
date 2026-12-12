@@ -12,9 +12,9 @@ Jerry is a self-hosted administration and monitoring application for Apache Tomc
 
 [WARs and checksums](https://github.com/Mucumba77/Jerry/releases/tag/v2.4.0)
 
-![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/dashboard.jpg)
+![Jerry dashboard in a test environment](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/dashboard.jpg)
 
-_The screenshots in this guide show Jerry 2.1.2. In 2.4.0 the range selector at the top controls all charts._
+_All screenshots show Jerry 2.4.0 running on Tomcat 8.5.100 with Java 8 and sample data._
 
 ## Getting started
 

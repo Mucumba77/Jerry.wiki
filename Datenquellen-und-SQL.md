@@ -8,7 +8,7 @@ Die Datenquellenansicht listet erkannte lokale/globale Tomcat-JNDI-Ressourcen so
 
 Verbindungstest und unterstützter Pool-Reset hängen von Berechtigung und Anbieter ab. Ein Reset kann laufende Anwendungen beeinflussen. Über **SQL öffnen** lässt sich eine Quelle im Arbeitsplatz auswählen. Der benötigte JDBC-Treiber muss zur Laufzeit passen und für Tomcat sichtbar sein. Eine direkte Quelle wird in [[Konfiguration]] beschrieben.
 
-![Datenquellen und Poolwerte](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/datasources.jpg)
+![Gemeinsamer Pool mit vier belegten und einer freien Verbindung bei einem Maximum von zwölf](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/datasources.png)
 
 Gruppiere gemeinsame Pools, wenn mehrere JNDI-Namen auf dieselbe Ressource verweisen. So kannst du die Poolauslastung von der Zahl ihrer Deklarationen unterscheiden. Die Zeitreihe enthält nur tatsächlich erfasste Messwerte.
 
@@ -18,7 +18,7 @@ Gruppiere gemeinsame Pools, wenn mehrere JNDI-Namen auf dieselbe Ressource verwe
 2. Jeder Tab erhält eine **eigene serverseitige JDBC-Verbindung**. Autocommit ist beim Öffnen ausgeschaltet. Die erlaubten Aktionen richten sich nach Jerry-Rolle und den echten Rechten des Datenbankkontos.
 3. Das vom Treiber gemeldete Verbindungsschema beziehungsweise bei MySQL/MariaDB der Katalog wird nach Möglichkeit vorausgewählt. Kann kein eindeutiges Schema ermittelt werden, ein Schema im Browser wählen. Die Browserauswahl allein ändert das Verbindungsschema nicht; eine ausdrückliche Aktion setzt es, sofern der Treiber das unterstützt.
 
-![SQL-Arbeitsplatz mit Testdaten](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/sql-workspace.jpg)
+![SQL-Arbeitsplatz mit Testdaten](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/sql-workspace.png)
 
 ## Schreiben, ausführen und vervollständigen
 

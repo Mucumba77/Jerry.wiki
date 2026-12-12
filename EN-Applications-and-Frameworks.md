@@ -6,9 +6,11 @@
 
 The **Applications** page lists deployed contexts with host, state, sessions, request counters and monitoring mode. Open a context to see its details. Depending on your role and Tomcat capabilities, start, stop, reload, WAR deployment and undeployment may be available; these operations affect running applications. Jerry does not manage itself in the same way as another application.
 
+![Deployed applications with state, monitoring mode and request counters](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/applications.jpg)
+
 Detail tabs show context and initialization parameters, servlet/filter mappings, attributes, sessions, JSPs, configuration and monitoring. Session attribute values are displayed with limits; reported sizes are estimates, not exact heap measurements. Operators can perform permitted session actions. JSP features depend on Jasper and the Tomcat work directory.
 
-![Example application monitoring](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-monitoring.jpg)
+![Example application monitoring](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/application-monitoring.jpg)
 
 ## After deployment
 
@@ -26,9 +28,9 @@ A detected Quartz scheduler shows state, active jobs and counters for this JVM n
 
 The component view can detect supported local Spring JMS listeners and show their state, destination, active consumers and configured limits. It makes **no broker connection** and does not provide ActiveMQ broker queue depth. Timing of individual send/receive calls requires the optional adapter described in [Instrumentation](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation).
 
-![Spring and Quartz components](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-components.jpg)
+![Spring and Quartz components](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/application-components.jpg)
 
-![Local JMS listeners and Spring executors](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/application-jms.jpg)
+![Local JMS listener, Spring executor and Hibernate statistics](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/application-jms.jpg)
 
 ## Hibernate and Spring JPA
 

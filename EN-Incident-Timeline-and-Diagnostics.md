@@ -12,6 +12,8 @@ Suppose response times rise after a deployment. As an operator or administrator,
 4. Choose a pool for its history. Open the log explorer for the window or select a row’s one-minute radius. Choose the files to search and start the search. Log timestamps must be recognizable. A time match alone does not establish a causal link.
 5. Expand the JSON preview before saving the report. It contains the application name, time range, counters, comparison, event kinds and reduced thread information. It omits SQL, log bodies, full stacks, method names, message contents, headers, JDBC URLs and credentials. Review names and operational data before sharing.
 
+![Incident timeline with request rate, latency, GC and links to the pool and logs](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/incident-timeline.jpg)
+
 ### Deployment markers
 
 Jerry checks the actual context state after HostConfig returns. It waits up to three additional seconds for confirmation. A missing confirmation requires checking the application state. A failed deployment can leave a WAR and a stopped context for inspection. Jerry does not automatically retry or remove them.
@@ -31,6 +33,12 @@ An administrator can enable automatic diagnosis **only** on an extended applicat
 Jerry attempts three snapshots at 0, 2 and 5 seconds. Each includes up to 16 live, tracked threads with state, top method and lock owner. Idle applications may yield empty snapshots. The local journal keeps up to 256 markers, trims entries older than 30 days when writing and stores the thread snapshots with those markers. Detailed call events remain in memory. Journal and opt-in files are in the configured data directory. Restrict its permissions. A restart preserves the opt-in and extended baseline, but ends active leases.
 
 Use the matching 2.4 SDK for JDBC wait, connection hold, execution and optional asynchronous context propagation. See [integration examples](https://github.com/Mucumba77/Jerry/wiki/EN-HTTP-JMS-and-SQL-Instrumentation). Timing scopes can overlap. A parent can be absent due to sampling, expiry or queue limits. The JMS adapter measures local client activity only.
+
+### Reading a call chain
+
+Select a row in **Call chain** to filter by trace ID. The test application catches deliberate failures in a SQL operation, a JMS send and an outbound HTTP call. The incoming request completes with status 200 even though individual operations show status 500.
+
+![Filtered local trace with SQL, JMS and outbound HTTP calls](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/call-chain.jpg)
 
 ## Interpreting the evidence
 

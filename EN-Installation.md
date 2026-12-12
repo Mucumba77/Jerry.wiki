@@ -46,7 +46,7 @@ Continue only if the result is `OK` or `True`.
 4. Start Tomcat or wait for deployment, then open `https://SERVER:PORT/jerry/` through a protected administrative access path.
 5. Sign in using **your own Realm credentials**. Jerry installs neither an account nor a password.
 
-![Jerry sign-in page](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/login.jpg)
+![Jerry sign-in page](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/login.jpg)
 
 The WAR includes a Context with `privileged="true"`, which Jerry needs for Tomcat integration. If an external Context descriptor overrides this setting or Context configuration is managed externally, [docs/jerry.xml](https://github.com/Mucumba77/Jerry/blob/main/docs/jerry.xml) can be used as `$CATALINA_BASE/conf/Catalina/localhost/jerry.xml`. Tomcat documents the [`privileged` attribute](https://tomcat.apache.org/tomcat-11.0-doc/config/context.html). The Tomcat process must be able to write the data directory and read the allowed log directories.
 

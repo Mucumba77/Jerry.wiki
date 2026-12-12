@@ -8,7 +8,7 @@ The data source view lists detected local/global Tomcat JNDI resources and expli
 
 Connection testing and supported pool resets depend on permissions and the provider. A reset can affect running applications. **Open SQL** selects a source in the workspace. A compatible JDBC driver must be visible to Tomcat. See [Configuration](https://github.com/Mucumba77/Jerry/wiki/EN-Configuration) for a direct source.
 
-![Data sources and pool metrics](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/datasources.jpg)
+![Shared pool with four busy connections, one idle connection and a capacity of twelve](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/datasources.jpg)
 
 Group shared pools when several JNDI names refer to the same resource. This separates utilization from the number of declarations. Only collected samples appear in the history.
 
@@ -18,7 +18,7 @@ Group shared pools when several JNDI names refer to the same resource. This sepa
 2. Each tab receives its **own server-side JDBC connection**. Autocommit is off when it opens. Actions depend on the Jerry role and the database account's real permissions.
 3. Jerry preselects the connection schema reported by the driver, or the catalog for MySQL/MariaDB, when possible. Otherwise select a schema in the browser. Browser selection alone does not change the connection's schema; an explicit action sets it if the driver supports it.
 
-![SQL workspace with test data](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/sql-workspace.jpg)
+![SQL workspace with test data](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/sql-workspace.jpg)
 
 ## Write, execute and complete
 

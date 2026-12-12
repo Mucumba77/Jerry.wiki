@@ -8,7 +8,7 @@ Aus der [Störungszeitachse und Diagnose](https://github.com/Mucumba77/Jerry/wik
 
 Der Log-Explorer zeigt aktuelle und ältere Dateien aus den für Jerry freigegebenen Log-Wurzeln. Dateien auswählen, im geöffneten Log blättern oder mehrere markierte Dateien gemeinsam durchsuchen. Unterstützt werden auch rotierte und `.gz`-Dateien; Live-Tail gilt für aktuelle unkomprimierte Dateien. Mehrzeilige Stacktraces können als zusammengehörige Einträge betrachtet werden.
 
-![Log-Explorer mit Testlogs](https://raw.githubusercontent.com/Mucumba77/Jerry/main/docs/screenshots/logs.jpg)
+![Log-Explorer mit Warnung und erfolgreichem Verbindungsaufbau in orders.log](https://raw.githubusercontent.com/Mucumba77/Jerry/3657d34eaef6bf44138dcb90130c7237740757d5/docs/screenshots/logs.png)
 
 Suche, Dateigröße, Cache, Ergebnisumfang und Dauer sind begrenzt. Bei großen Archiven kann ein Hinweis auf abgeschnittene oder begrenzte Ergebnisse erscheinen. Nur Pfade innerhalb der konfigurierten Wurzeln werden zugelassen; Pfad- und Symlink-Ausbrüche sind gesperrt. ISO- und JULI-Zeitstempel werden erkannt, zusätzliche Formate können in [[Konfiguration]] definiert werden. Log-Inhalte können sensible Daten enthalten und unterliegen den Zugriffsrechten und Datenschutzvorgaben der Umgebung.
 
